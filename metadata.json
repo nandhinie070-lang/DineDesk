@@ -1,0 +1,6 @@
+{
+  "name": "DineDesk – Restaurant Ordering Platform",
+  "description": "Full-stack restaurant ordering, table reservation, kitchen operations, and management platform backed by PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
